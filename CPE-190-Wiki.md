@@ -1,1 +1,1 @@
-Welcome to the CPE190 wiki!
+Welcome to Project Athena wiki!
